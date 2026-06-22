@@ -1,0 +1,1 @@
+export default function App() { return <div className="p-8 text-center"><h1 className="text-3xl font-bold">Configurar stack Nodejs  React  PostgreSQL para novo projeto</h1><p className="mt-4 text-gray-500">Aplicação em desenvolvimento pelo DevPro</p></div> }
